@@ -17,7 +17,7 @@ void setup() {
     tft.print("PONG");
 
     tft.drawRect(20, 120, 200, 60, ST77XX_WHITE);   // rectangle
-    tft.fillCircle(120, 250, 20, ST77XX_YELLOW);    // disque
+    tft.fillCircle(120, 250, 20, ST77XX_BLUE);    // disque
 }
 
 void loop() {}
